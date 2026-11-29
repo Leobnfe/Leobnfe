@@ -5,7 +5,7 @@
 
 ---
 
-### 🤖 Linguagens 
+
 
 <p align="left">
   <a href="https://skillicons.dev">
